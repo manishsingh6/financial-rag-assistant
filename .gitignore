@@ -1,0 +1,18 @@
+#idea files
+.idea/
+.idea
+.env
+#Python generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info/
+wheels/
+
+#Virtual environments
+.venv
+
+#Generated files
+document_storage
+user_data
